@@ -1,4 +1,4 @@
-from tools_server import server
+from src.mcp_server.tools_server2 import server
 
 if __name__=='__main__':
     server.run(

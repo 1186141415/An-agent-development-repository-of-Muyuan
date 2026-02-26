@@ -1,10 +1,11 @@
 {
   "dependencies": ["./requirements.txt"],
   "graphs": {
-    "agent": "./src/agent/my_agent.py:agent"
+    "agent": "./src/agent/my_agent2.py:agent"
   },
   "env": {
-    "LANGSMITH_API_KEY": ""},
+    "LANGSMITH_API_KEY": ""
+  },
   "image_distro": "wolfi"
 
 }
