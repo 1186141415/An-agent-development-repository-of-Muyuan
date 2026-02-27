@@ -1,5 +1,6 @@
 import asyncio
 
+
 from langchain_mcp_adapters.client import MultiServerMCPClient
 from langgraph.prebuilt import create_react_agent
 
@@ -8,7 +9,7 @@ from langchain_openai import ChatOpenAI
 llm = ChatOpenAI(
     temperature=0.5,
     model='deepseek-chat',
-    api_key='-',
+    api_key='',
     base_url="https://api.deepseek.com")
 
 # python MCP服务端的链接配置
